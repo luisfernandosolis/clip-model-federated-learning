@@ -16,7 +16,6 @@ class FOCoOpServer(BaseServer):
         self.ema = server_args["ema"]
         self.num_ex_prompt = server_args["num_ex_prompt"]
         self.global_round = 0
-
         self.uot = server_args["uot"]
 
     def fit(self):

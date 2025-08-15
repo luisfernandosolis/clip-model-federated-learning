@@ -60,25 +60,25 @@ parser.add_argument('--method', type=str, default='FOCoOp')
 # ---------- dataset partition ----------
 parser.add_argument('--id_dataset', type=str, default='cifar100', help='the ID dataset')
 parser.add_argument('--leave_out', type=str, default='art_painting')
-parser.add_argument('--dataset_path', type=str, default='/path/to/datasets', help='path to dataset')
+parser.add_argument('--dataset_path', type=str, default='/home/msc2024/ra214616/ra214616_files/concordia_research/FOCoOp/src/data/datasets', help='path to dataset')
 parser.add_argument('--alpha', type=float, default=0.1, help='parameter of dirichlet distribution')
-parser.add_argument('--num_client', type=int, default=10, help='number of clients')
+parser.add_argument('--num_client', type=int, default=2, help='number of clients')
 parser.add_argument('--dataset_seed', type=int, default=21, help='seed to split dataset')
 parser.add_argument('--pathological', action="store_true", help='using pathological method split dataset')
 parser.add_argument('--non_overlap', action="store_true", help='using iid method split dataset')
 parser.add_argument('--class_per_client', type=int, default=20, help='classes per client')
-parser.add_argument('--num_classes', type=int, default=100, help='number of dataset classes')
+parser.add_argument('--num_classes', type=int, default=10, help='number of dataset classes')
 # ---------- backbone ----------
 parser.add_argument('--backbone', type=str, choices=['resnet', 'clip'], default='clip', help='backbone model of task')
 # ---------- device ----------
-parser.add_argument('--device', type=str, default='cuda:0', help='device')
+parser.add_argument('--device', type=str, default='cpu', help='device')
 # ---------- server configuration ----------
 parser.add_argument('--join_ratio', type=float, default=1., help='join ratio')
 parser.add_argument('--communication_rounds', type=int, default=10, help='total communication round')
 parser.add_argument('--checkpoint_path', type=str, default='default', help='check point path')
 # ---------- client configuration ----------
 parser.add_argument('--local_epochs', type=int, default=2, help='local epochs')
-parser.add_argument('--batch_size', type=int, default=32, help='batch size') #128
+parser.add_argument('--batch_size', type=int, default=2, help='batch size') #128
 parser.add_argument('--num_workers', type=int, default=2, help='dataloader\'s num_workers')
 parser.add_argument('--pin_memory', type=bool, default=False, help='dataloader\'s pin_memory')
 # ---------- optimizer --------

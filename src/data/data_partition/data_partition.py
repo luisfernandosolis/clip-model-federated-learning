@@ -65,7 +65,7 @@ def dirichlet_load_train_clip(dataset_path, id_dataset, num_client, num_shot, al
         class_names = train_data.classes
         num_class = 10
     elif id_dataset == "cifar100":
-        train_data = CIFAR100(root, train=True, download=False, transform=transform)
+        train_data = CIFAR100(root, train=True, download=True, transform=transform)
         targets = train_data.targets
         class_names = train_data.classes
         num_class = 100
@@ -298,27 +298,27 @@ def pathological_load_test_clip(
         test_data = ImageFolder(os.path.join(root, id_dataset, "train"), transform=transform)
 
     elif id_dataset == "food101":
-        test_data = Food101(root, split="test", download=False, transform=transform)
+        test_data = Food101(root, split="test", download=True, transform=transform)
         targets = test_data._labels
         class_names = test_data.classes
         num_class = 101
     elif id_dataset == "pet37":
-        test_data = OxfordIIITPet(root, split="test", download=False, transform=transform)
+        test_data = OxfordIIITPet(root, split="test", download=True, transform=transform)
         targets = test_data._labels
         class_names = test_data.classes
         num_class = 37
     elif id_dataset == "flowers102":
-        test_data = Flowers102(root, split="test", download=False, transform=transform)
+        test_data = Flowers102(root, split="test", download=True, transform=transform)
         targets = test_data._labels
         class_names = test_data.classes
         num_class = 102
     elif id_dataset == "caltech101":
-        test_data = Caltech101(root, split="test", download=False, transform=transform)
+        test_data = Caltech101(root, split="test", download=True, transform=transform)
         targets = test_data._labels
         class_names = test_data.classes
         num_class = 101
     elif id_dataset == "dtd":
-        test_data = DTD(root, split="test", download=False, transform=transform)
+        test_data = DTD(root, split="test", download=True, transform=transform)
         targets = test_data._labels
         class_names = test_data.classes
         num_class = 47

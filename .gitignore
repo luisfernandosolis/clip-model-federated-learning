@@ -163,3 +163,8 @@ cython_debug/
 results/
 wandb/
 checkpoint/
+
+
+
+/src/data/datasets/
+/src/models/model_clip/

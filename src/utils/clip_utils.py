@@ -9,7 +9,7 @@ import src.models.clip_w_local.modified_clip_model_otp as load_otp_clip
 def load_clip_to_cpu(clip_backbone_name, method=None):
     backbone_name = clip_backbone_name
     url = clip._MODELS[backbone_name]
-    model_path = clip._download(url, root="/path/to/clip")
+    model_path = clip._download(url, root="/home/msc2024/ra214616/ra214616_files/concordia_research/FOCoOp/src/models/model_clip")
 
     try:
         model = torch.jit.load(model_path, map_location="cpu").eval()
